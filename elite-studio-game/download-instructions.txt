@@ -1,0 +1,34 @@
+# Orbital Dodge - Download Instructions
+
+## Project Files Location
+All source files are located in: /workspace/elite-studio-game/
+
+## Core Source Files (Copy these):
+- index.html
+- package.json
+- tsconfig.json
+- tsconfig.node.json
+- vite.config.ts
+- src/App.tsx
+- src/main.tsx
+- src/index.css
+- src/vite-env.d.ts
+- src/store/gameStore.ts
+- src/engine/GameEngine.ts
+- src/engine/Vector2.ts
+- src/components/MainMenu.tsx
+- src/components/GameHUD.tsx
+- src/components/GameOverScreen.tsx
+- src/components/Shop.tsx
+- src/components/CommandCenter.tsx
+- PANEL_DECISION.md
+
+## To Run Locally:
+1. Copy all files above to a new folder on your machine
+2. Run: npm install
+3. Run: npm run dev
+4. Open browser to http://localhost:5173
+
+## Notes:
+- Do NOT copy the node_modules folder (run npm install instead)
+- The game uses React 18, TypeScript, Vite, Tailwind CSS, and Zustand
